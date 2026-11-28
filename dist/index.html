@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Небольшая прогулка по осеннему лесу.">
+  <title>Там, где шуршит листва</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --paper: #f5efdf;
+      --muted: #d7cbb6;
+      --amber: #edb271;
+      --ink: #201b15;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #181611; color: var(--paper); font-family: system-ui, sans-serif; }
+    .hero {
+      position: relative;
+      isolation: isolate;
+      display: grid;
+      align-items: end;
+      min-height: clamp(34rem, 81svh, 54rem);
+      padding: clamp(2rem, 7vw, 7rem);
+      background: #373024;
+    }
+    .hero img, .hero::after { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .hero img { z-index: -2; object-fit: cover; object-position: center 52%; }
+    .hero::after {
+      z-index: -1;
+      content: "";
+      background: linear-gradient(0deg, rgba(20, 15, 10, .87), transparent 86%),
+                  linear-gradient(90deg, rgba(20, 15, 10, .56), transparent 85%);
+    }
+    .hero-inner { max-width: 78rem; width: 100%; margin-inline: auto; }
+    .eyebrow { color: var(--amber); font-size: .875rem; font-weight: 650; letter-spacing: .16em; text-transform: uppercase; }
+    h1, h2 { margin: 0; font-family: Georgia, serif; font-weight: 400; letter-spacing: -.045em; }
+    h1 { font-size: clamp(3rem, 8.3vw, 8rem); line-height: .98; }
+    h1 em { font-weight: 400; }
+    .intro { max-width: 34rem; margin: 1.75rem 0 0; color: var(--paper); font-size: clamp(1rem, 2vw, 1.25rem); line-height: 1.6; }
+    .walk { background: var(--paper); color: var(--ink); padding: clamp(3rem, 8vw, 8rem) clamp(2rem, 7vw, 7rem); }
+    .walk-inner { max-width: 78rem; margin-inline: auto; display: grid; grid-template-columns: .9fr 1fr; gap: clamp(2rem, 8vw, 8rem); align-items: start; }
+    .walk h2 { font-size: clamp(2.7rem, 5.7vw, 6rem); line-height: .98; }
+    .walk h2 em { color: #875027; }
+    dl { margin: 0; border-top: 1px solid #bfb09a; }
+    .detail { padding: 1.15rem 0; border-bottom: 1px solid #bfb09a; }
+    dt { font-weight: 700; }
+    dd { margin: .3rem 0 0; max-width: 42ch; color: #57493b; line-height: 1.55; }
+    .credit { margin: 1.4rem 0 0; font-size: .875rem; }
+    .credit a { color: #6b4228; text-underline-offset: .22em; }
+    @media (max-width: 42rem) {
+      .hero { min-height: clamp(30rem, 77svh, 43rem); }
+      .walk-inner { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <img src="forest.jpg" alt="Тропа в осеннем лесу, усыпанная рыжими листьями" fetchpriority="high">
+      <div class="hero-inner">
+        <p class="eyebrow">Осенняя прогулка</p>
+        <h1 id="title">Там, где<br><em>шуршит листва</em></h1>
+        <p class="intro">Сверните на знакомую лесную тропу и пройдите её чуть медленнее обычного. Через несколько шагов станет слышно, как по-разному шуршит листва.</p>
+      </div>
+    </section>
+    <section class="walk" aria-labelledby="walk-title">
+      <div class="walk-inner">
+        <h2 id="walk-title">Что заметить<br><em>по дороге</em></h2>
+        <div>
+          <dl>
+            <div class="detail">
+              <dt>Листья под ногами</dt>
+              <dd>Сухие шуршат на открытой тропе, а в тени после дождя прилипают к подошвам.</dd>
+            </div>
+            <div class="detail">
+              <dt>Свет между стволами</dt>
+              <dd>Остановитесь у просвета и посмотрите, как солнце подсвечивает края листьев на ветках.</dd>
+            </div>
+            <div class="detail">
+              <dt>Лес без звука шагов</dt>
+              <dd>Постойте минуту. Прислушайтесь к ветру в кронах и каплям, которые падают с веток.</dd>
+            </div>
+          </dl>
+          <p class="credit"><a href="https://unsplash.com/photos/wGoKAJGAeNs">Фото Даниэля Й. Шварца</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
